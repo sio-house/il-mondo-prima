@@ -1,0 +1,4 @@
+# Noodle runtime state
+.noodle/
+.worktrees
+brain/.obsidian/workspace*.json
